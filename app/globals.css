@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand: #0d59f2;
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-tertiary: var(--text-tertiary);
+}
+
+:root {
+  --background: #0d59f2;
+  --foreground: #ffffff;
+  --text-primary: #a2f0ff;
+  --text-secondary: #0037a8;
+  --text-tertiary: #0037a8;
+}
+
+[data-theme="light"] {
+  --background: #0d59f2;
+  --foreground: #ffffff;
+  --text-primary: #a2f0ff;
+  --text-secondary: #0037a8;
+  --text-tertiary: #0037a8;
+}
+
+[data-theme="dark"] {
+  --background: #000000;
+  --foreground: #ffffff;
+  --text-primary: #ffffff;
+  --text-secondary: #aaaaaa;
+  --text-tertiary: #aaaaaa;
+}
+
+[data-theme="purple"] {
+  --background: #2b0b42;
+  --foreground: #ffffff;
+  --text-primary: #ffffff;
+  --text-secondary: #ff3df0;
+  --text-tertiary: #ff3df0;
+}
+
+[data-theme="green"] {
+  --background: #5cac66;
+  --foreground: #ffffff;
+  --text-primary: #ccff4a;
+  --text-secondary: #276229;
+  --text-tertiary: #276229;
+}
+
+[data-theme="orange"] {
+  --background: #f0e3ce;
+  --foreground: #000000;
+  --text-primary: #101010;
+  --text-secondary: #de6f3d;
+  --text-tertiary: #de6f3d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.card-stack {
+  perspective: 1000px;
+}
+
+.card-item {
+  transition: transform 0.5s ease-out, box-shadow 0.3s ease;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* Specific offsets for the layered card effect */
+.card-1 {
+  transform: rotate(-8deg) translateX(-15%) translateY(10px);
+  z-index: 10;
+}
+
+.card-2 {
+  transform: rotate(-2deg) translateX(-5%) translateY(-5px);
+  z-index: 20;
+}
+
+.card-3 {
+  transform: rotate(4deg) translateX(5%) translateY(5px);
+  z-index: 30;
+}
+
+.card-4 {
+  transform: rotate(10deg) translateX(15%) translateY(-10px);
+  z-index: 40;
+}
+
+.text-condensed-bold {
+  font-family: var(--font-anton), 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+}
+
+.font-anton {
+  font-family: var(--font-anton);
+}

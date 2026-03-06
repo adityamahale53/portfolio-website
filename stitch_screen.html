@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Pratham Portfolio | Illustrator, Designer &amp; Animator</title>
+<!-- Google Fonts for Typography -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+            impact: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif'],
+          },
+          colors: {
+            brand: '#0d59f2',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for Layout and Effects -->
+<style data-purpose="custom-layouts">
+    .card-stack {
+      perspective: 1000px;
+    }
+    .card-item {
+      transition: transform 0.5s ease-out, box-shadow 0.3s ease;
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3);
+    }
+    /* Specific offsets for the layered card effect */
+    .card-1 { transform: rotate(-8deg) translateX(-15%) translateY(10px); z-index: 10; }
+    .card-2 { transform: rotate(-2deg) translateX(-5%) translateY(-5px); z-index: 20; }
+    .card-3 { transform: rotate(4deg) translateX(5%) translateY(5px); z-index: 30; }
+    .card-4 { transform: rotate(10deg) translateX(15%) translateY(-10px); z-index: 40; }
+
+    .text-condensed-bold {
+      font-family: 'Impact', sans-serif;
+      letter-spacing: -0.02em;
+      line-height: 0.9;
+    }
+    
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-6 md:p-12 overflow-x-hidden">
+<!-- BEGIN: Header Section -->
+<header class="flex flex-col items-center text-center space-y-1" data-purpose="navigation-header">
+<span class="text-[10px] md:text-xs font-bold tracking-[0.2em] uppercase" style="">Pune, India</span>
+<a class="text-[10px] md:text-xs font-medium tracking-wider text-gray-500 hover:text-brand transition-colors" href="mailto:hello@pratham.design" style="">adityamahale53@gmail.com</a>
+</header>
+<!-- END: Header Section -->
+<!-- BEGIN: Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center py-12" data-purpose="hero-content">
+<!-- Title -->
+<h1 class="text-condensed-bold text-7xl md:text-9xl uppercase mb-12 select-none" style="">
+      Aditya Mahale</h1>
+<!-- BEGIN: Overlapping Card Stack -->
+<div class="relative w-full max-w-[320px] md:max-w-[450px] aspect-square flex items-center justify-center card-stack mb-16" data-purpose="portfolio-preview-stack">
+<!-- Card 1 (Green Theme) -->
+<div class="absolute w-1/2 aspect-square rounded-2xl overflow-hidden bg-[#a6f642] card-item card-1">
+<img alt="Illustration 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZVATt-Z4WbBvvKPC6jH4XBvnK8tGPirLGzeJ8oWpE_wtQU4DSKv0bPc_Q8aP5QULs2_f9gfjNWekssE1EJBusNGhf2BdbCGCSJDJVHMDXNlkFcZXqixtMDIPva6k7I_QZw_HPqlU5buGCshqHnau62a7HTcgyB1vMTf5WdATG9LEpSt6jJ41Yii63twGex-G9KPXL_AueFuCBJdHlZwdHvJTT75iy5hwpK8PbxBRn51_cE4HlR8iD0Kc4kvSmaiogZoQhWNEHCw" style="">
+</div>
+<!-- Card 2 (Blue Theme) -->
+<div class="absolute w-1/2 aspect-square rounded-2xl overflow-hidden bg-[#0d59f2] card-item card-2">
+<img alt="Illustration 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtNZVFHgDr2hvFn8nC9ZZU-EPhhQx9dpUMYWRf5KJLdb3ufqayW8Hetl-jsENv87oMFOFlGISqclG5OKkXPutUJesYEwXu-L5YP8sPCX2H9MQqVcqEZ1FwxXWAodG34x6h3S7vqGuwdKPGFcXlYN1-9s2HSwXqCQWL7YI8OYB4ikTMMU5UoRmcxhUCRz-xozmJoFqYJV9IoO92-AI1_0XrA07YZdMYrxY-Q3xm0SOC4B2lh3sRzOJb7DzQTQxF9_F_7mn5LQg1_Q" style="">
+</div>
+<!-- Card 3 (Yellow/Green Theme) -->
+<div class="absolute w-1/2 aspect-square rounded-2xl overflow-hidden bg-[#e2f144] card-item card-3">
+<img alt="Illustration 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDNU5sxOdUMUi0Q_Z44z0ZENk8wha5bHmEXTea_fh5ftEpHv2gTZ_d542X6dmatDcfFU570mu9OZNyO7HQYza9vyRiqSk6pdu79sXTIlRnY5abEmADAfLb8LHvviEgcveRRxudbEUfNXatoaqWjRY4yretpFzLgrgASP1U-boUBQgoteb1RYTfXLx60lGOTthxPVRFMaysYxmyy7Fm7ghUXK93a9pahF4vrl9Nxe2eK0XHpuH04km2tFdiITPxgJuLTFKSFseHTQ" style="">
+</div>
+<!-- Card 4 (Pink/Text Theme) -->
+<div class="absolute w-1/2 aspect-square rounded-2xl overflow-hidden bg-[#fce4ec] card-item card-4">
+<div class="p-4 flex flex-col items-center justify-center h-full text-center">
+<span class="text-[8px] uppercase font-bold text-gray-400 mb-1" style="">The place to</span>
+<span class="text-lg md:text-xl font-impact leading-none text-pink-600" style="">Work, Play, Shop, Relax, Eat.</span>
+</div>
+</div>
+</div>
+<!-- END: Overlapping Card Stack -->
+<!-- Secondary Title -->
+<div class="text-center" data-purpose="profession-title">
+<h2 class="text-condensed-bold text-4xl md:text-6xl text-gray-300 uppercase leading-none" style="">
+            Illustrator,
+        </h2>
+<h2 class="text-condensed-bold text-4xl md:text-6xl text-gray-300 uppercase leading-none" style="">
+            Designer &amp; Animator
+        </h2>
+</div>
+</main>
+<!-- END: Main Content -->
+<!-- BEGIN: Footer Section -->
+<footer class="text-center mt-8" data-purpose="client-list">
+<h3 class="text-[10px] md:text-xs font-bold tracking-[0.2em] uppercase mb-2" style="">Clients Include</h3>
+<p class="text-[8px] md:text-[10px] tracking-widest text-gray-400 uppercase max-w-md mx-auto leading-relaxed" style="">
+      Apple, Amazon, Adobe, The New York Times, ShakeShack, Lululemon, NPR, Google, Spotify, Nike
+    </p>
+<!-- Theme Switcher Interaction (Visual Only) -->
+<div class="mt-8 flex justify-center gap-2" data-purpose="ui-elements">
+<button class="w-3 h-3 rounded-full bg-brand" style=""></button>
+<button class="w-3 h-3 rounded-full bg-purple-900" style=""></button>
+<button class="w-3 h-3 rounded-full bg-green-600" style=""></button>
+<button class="w-3 h-3 rounded-full bg-orange-100 border border-gray-200" style=""></button>
+</div>
+</footer>
+<!-- END: Footer Section -->
+</body></html>
